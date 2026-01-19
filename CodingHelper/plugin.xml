@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+
+   <extension
+         point="org.eclipse.ui.views">
+      <category
+            name="Coding Helper Category"
+            id="CodingHelperCategoryID">
+      </category>
+      <view
+            id="com.kjy.codinghelper.views.CodingHelperView"
+            name="Coding Helper View"
+            icon="icons/sample.png"
+            class="com.kjy.codinghelper.views.CodingHelperView"
+            category="CodingHelperCategoryID"
+            inject="true">
+      </view>
+   </extension>
+   
+   <extension
+         point="org.eclipse.ui.preferencePages">
+      <page
+            class="com.kjy.codinghelper.views.CodingHelperPreferencePage"
+            id="com.kjy.codinghelper.preferences.page"
+            name="Coding Helper">
+      </page>
+   </extension>
+   
+   <!--
+   <extension
+         point="org.eclipse.ui.perspectiveExtensions">
+      <perspectiveExtension
+            targetID="org.eclipse.jdt.ui.JavaPerspective">
+         <view
+               id="com.kjy.codinghelper.views.CodingHelperView"
+               relative="org.eclipse.ui.views.ProblemView"
+               relationship="right"
+               ratio="0.5">
+         </view>
+      </perspectiveExtension>
+   </extension>
+   
+   <extension
+         point="org.eclipse.help.contexts">
+      <contexts
+            file="contexts.xml">
+      </contexts>
+   </extension>
+   -->
+   
+   <extension
+         point="org.eclipse.core.runtime.preferences">
+      <initializer
+            class="com.kjy.codinghelper.preferences.PreferenceInitializer">
+      </initializer>
+   </extension>
+
+</plugin>
